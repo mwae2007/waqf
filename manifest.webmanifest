@@ -1,0 +1,17 @@
+{
+  "name": "وقف لمنصور بن سمار ولمن نشره واستخدمه",
+  "short_name": "وقف منصور",
+  "description": "مواقيت الصلاة واتجاه القبلة والقرآن الكريم وحصن المسلم بثماني لغات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d3f41",
+  "theme_color": "#0d3f41",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

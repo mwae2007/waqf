@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وقف لمنصور بن سمار</title>
+<meta name="claude:search" content="Islamic waqf website with automatic prayer times by location, a Qibla compass and a library of trusted links: the Holy Quran, Hisn al-Muslim, recitations, official fatwa sites and the Prophet's prayer description. Eight languages chosen from the top bar. Deep teal and gold design with a mihrab arch and geometric star pattern.">
+<meta name="theme-color" content="#0d3f41">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="وقف منصور">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&family=Vazirmatn:wght@400;600;800&family=Noto+Sans+SC:wght@400;600;700&family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, reverent, dignified — few hues, fine detail, air.
+   IDEA: a mosque's prayer-time board under a carved mihrab arch.
+   PICTURE: the live next-prayer arch with countdown, framed by an eight-point star lattice; a Qibla compass rose.
+   COLOUR+TYPE: deep teal field, turquoise tile support, burnished gold accent; Amiri / Naskh, Nastaliq for Urdu, Vazirmatn for Persian, Lora for Latin.
+   LAYOUT: teal band carries header + prayer board; light body with qibla, library, prayer steps; teal footer. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f6,#0a1c1d);--card:light-dark(#ffffff,#10292a);--ink:light-dark(#12302f,#e6efec);--mute:light-dark(#5b716e,#9db3ae);--teal:#0d3f41;--teal2:#155a5a;--tile:#2a9d8f;--gold:#c99b45;--gold2:#e9cf94;--line:light-dark(#e3e7e2,#1f3d3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--f);overflow-x:clip;--f:"Noto Naskh Arabic","Amiri",serif;--h:"Amiri","Noto Naskh Arabic",serif}
+html[lang=ur] body{--f:"Noto Nastaliq Urdu","Noto Naskh Arabic",serif;--h:"Noto Nastaliq Urdu",serif;line-height:2.1}
+html[lang=fa] body{--f:"Vazirmatn",sans-serif;--h:"Vazirmatn",sans-serif}
+html[lang=zh] body{--f:"Noto Sans SC",sans-serif;--h:"Noto Sans SC",sans-serif}
+html[lang=en] body,html[lang=fr] body,html[lang=es] body,html[lang=tr] body{--f:"Lora",Georgia,serif;--h:"Lora",Georgia,serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+a{color:inherit}
+button,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--teal);color:#f4efe2;position:relative;overflow:hidden;padding-bottom:48px}
+.hero::before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23e9cf94' stroke-opacity='.09' stroke-width='1.2'%3E%3Crect x='28' y='28' width='40' height='40'/%3E%3Crect x='28' y='28' width='40' height='40' transform='rotate(45 48 48)'/%3E%3Ccircle cx='48' cy='48' r='9'/%3E%3Cpath d='M0 48h20M76 48h20M48 0v20M48 76v20'/%3E%3C/g%3E%3C/svg%3E");pointer-events:none}
+.hero>*{position:relative}
+.top{display:flex;align-items:center;gap:14px;padding:14px 0;flex-wrap:wrap;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--h);font-weight:700;font-size:18px;color:var(--gold2)}
+.brand svg{width:34px;height:34px}
+.langs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:2px}
+.langs button{flex:none;border:1px solid rgba(233,207,148,.35);background:transparent;color:#f4efe2;border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer;white-space:nowrap}
+.langs button[aria-pressed=true]{background:var(--gold);color:#1b1407;border-color:var(--gold);font-weight:700}
+.head{text-align:center;padding:26px 0 8px}
+.head h1{font-family:"Amiri",serif;font-weight:700;font-size:clamp(30px,5.4vw,52px);line-height:1.35;margin:0;text-wrap:balance;color:#fff}
+.head .tr{color:var(--gold2);margin:6px auto 0;max-width:640px;font-size:17px;text-wrap:balance}
+.orn{display:block;margin:0 auto 10px;width:150px;height:18px}
+</style>
+<header class="hero">
+ <div class="wrap">
+  <div class="top">
+   <div class="brand"><svg viewBox="0 0 40 40" fill="none" stroke="#e9cf94" stroke-width="1.6"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="4.5"/></svg><span data-t="brandname"></span></div>
+   <nav class="langs" id="langs" aria-label="Language"></nav>
+  </div>
+  <div class="head">
+   <svg class="orn" viewBox="0 0 150 18" fill="none" stroke="#c99b45" stroke-width="1.2"><path d="M0 9h55M95 9h55"/><path d="M75 1l4 8-4 8-4-8z" fill="#c99b45"/><circle cx="62" cy="9" r="2.5"/><circle cx="88" cy="9" r="2.5"/></svg>
+   <h1 lang="ar" dir="rtl">وقف لمنصور بن سمار ولمن نشره واستخدمه</h1>
+   <p class="tr" id="trTitle"></p>
+  </div>
+
+<style>
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:22px;margin-top:22px;align-items:stretch}
+.arch{position:relative;border-radius:200px 200px 22px 22px;background:linear-gradient(180deg,#155a5a,#0b3436);border:1.5px solid rgba(233,207,148,.55);padding:54px 22px 26px;text-align:center;box-shadow:inset 0 0 0 8px rgba(13,63,65,.9),inset 0 0 0 9px rgba(233,207,148,.25),0 20px 40px rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:360px}
+.arch .lamp{width:46px;height:60px;margin-bottom:6px}
+.arch small{color:var(--gold2);font-size:15px}
+.arch .nm{font-family:var(--h);font-size:clamp(34px,5vw,48px);font-weight:700;line-height:1.3;color:#fff}
+.arch .at{font-size:20px;color:#f4efe2;opacity:.9;white-space:nowrap}
+.cd{font:600 clamp(36px,6vw,54px)/1.1 "Lora",serif;letter-spacing:1px;color:var(--gold2);margin:10px 0 4px;direction:ltr;font-variant-numeric:tabular-nums}
+.dates{margin-top:12px;font-size:15px;color:#d7e3df;line-height:1.6}
+.list{background:rgba(255,255,255,.06);border:1px solid rgba(233,207,148,.25);border-radius:22px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:12px;padding:9px 12px;border-radius:14px}
+.row .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(233,207,148,.12);color:var(--gold2)}
+.row .ic svg{width:24px;height:24px}
+.row b{font-family:var(--h);font-size:19px;font-weight:700}
+.row span.t{font:600 20px "Lora",serif;white-space:nowrap;font-variant-numeric:tabular-nums;direction:ltr}
+.row.now{background:var(--gold);color:#1b1407}.row.now .ic{background:rgba(27,20,7,.12);color:#1b1407}
+.row.past{opacity:.55}
+.loc{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px;padding-top:12px;border-top:1px solid rgba(233,207,148,.2)}
+.loc .where{flex:1 1 100%;font-size:15px;color:#d7e3df;display:flex;gap:6px;align-items:center}
+.loc .where svg{width:18px;height:18px;flex:none;color:var(--gold2)}
+.btn{border:0;border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;background:var(--gold);color:#1b1407;font-weight:700;display:inline-flex;gap:8px;align-items:center}
+.btn svg{width:18px;height:18px}
+.sel{min-height:44px;border-radius:12px;border:1px solid rgba(233,207,148,.35);background:#0b3436;color:#f4efe2;padding:6px 10px;max-width:100%;flex:1 1 160px}
+@media(max-width:760px){.board{grid-template-columns:minmax(0,1fr)}.arch{min-height:300px}}
+</style>
+  <section class="board" aria-live="polite">
+   <div class="arch">
+    <svg class="lamp" viewBox="0 0 46 60" fill="none" stroke="#e9cf94" stroke-width="1.5"><path d="M23 0v8"/><path d="M14 8h18l-2 6H16z"/><path d="M12 14c0 0-4 10-4 18 0 10 7 16 15 16s15-6 15-16c0-8-4-18-4-18z" fill="rgba(233,207,148,.15)"/><path d="M23 48v6M18 56h10"/><path d="M23 22c3 4 3 9 0 12-3-3-3-8 0-12z" fill="#e9cf94"/></svg>
+    <small data-t="next"></small>
+    <div class="nm" id="nextName">—</div>
+    <div class="at" id="nextAt"></div>
+    <div class="cd" id="cd">--:--:--</div>
+    <small data-t="left"></small>
+    <div class="dates"><div id="hijri"></div><div id="greg"></div></div>
+   </div>
+   <div class="list">
+    <div id="rows"></div>
+    <div class="loc">
+     <div class="where"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-7 7-12a7 7 0 10-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="where">—</span></div>
+     <button class="btn" id="gps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2" fill="currentColor"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg><span data-t="locate"></span></button>
+     <select class="sel" id="city" aria-label="city"></select>
+     <select class="sel" id="method" aria-label="method"></select>
+     <select class="sel" id="asr" aria-label="asr"></select>
+    </div>
+   </div>
+  </section>
+ </div>
+</header>
+
+<style>
+.band{padding:clamp(36px,5vw,64px) 0}
+.sh{display:flex;align-items:center;gap:12px;margin:0 0 22px}
+.sh h2{font-family:var(--h);font-size:clamp(28px,4vw,38px);line-height:1.3;margin:0;color:var(--teal2)}
+:root[data-theme=dark] .sh h2{color:var(--gold2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sh h2{color:var(--gold2)}}
+.sh svg{width:38px;height:38px;color:var(--gold);flex:none}
+.qibla{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:34px;align-items:center}
+.dial{position:relative;aspect-ratio:1;max-width:340px;width:100%;margin:auto}
+.dial svg{width:100%;height:100%;display:block}
+#rose{transition:transform .25s linear;transform-origin:50% 50%}
+.qinfo .deg{font:700 clamp(44px,7vw,64px)/1 "Lora",serif;color:var(--teal2);direction:ltr;display:inline-block}
+:root[data-theme=dark] .qinfo .deg{color:var(--gold2)}
+.qinfo p{color:var(--mute);margin:8px 0 14px;max-width:52ch}
+.chip{display:inline-flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:0 0 8px;font-size:15px}
+.btn2{border:1.5px solid var(--teal2);background:transparent;color:var(--ink);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;font-weight:700}
+@media(max-width:700px){.qibla{grid-template-columns:minmax(0,1fr);text-align:center}.qinfo p{margin-inline:auto}}
+</style>
+<section class="band" id="qibla">
+ <div class="wrap">
+  <div class="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 9l8-5 8 5v11H4z"/><path d="M4 12h16"/><path d="M10 20v-5h4v5"/></svg><h2 data-t="qibla"></h2></div>
+  <div class="qibla">
+   <div class="dial">
+    <svg viewBox="0 0 300 300">
+     <g id="rose">
+      <circle cx="150" cy="150" r="146" fill="var(--card)" stroke="var(--gold)" stroke-width="2"/>
+      <circle cx="150" cy="150" r="132" fill="none" stroke="var(--line)" stroke-width="1"/>
+      <g id="ticks"></g>
+      <text x="150" y="44" text-anchor="middle" font-family="Lora" font-weight="700" font-size="20" fill="#b3412f">N</text>
+      <text x="262" y="157" text-anchor="middle" font-family="Lora" font-size="16" fill="var(--mute)">E</text>
+      <text x="150" y="270" text-anchor="middle" font-family="Lora" font-size="16" fill="var(--mute)">S</text>
+      <text x="38" y="157" text-anchor="middle" font-family="Lora" font-size="16" fill="var(--mute)">W</text>
+      <g id="needle">
+       <path d="M150 150 L143 150 L150 80 L157 150 Z" fill="var(--gold)"/>
+       <path d="M150 150 L143 150 L150 196 L157 150 Z" fill="var(--line)"/>
+       <g transform="translate(150 66)"><rect x="-13" y="-13" width="26" height="26" rx="3" fill="#1a1a1a" stroke="var(--gold)" stroke-width="2"/><path d="M-13 -5h26" stroke="var(--gold)" stroke-width="2.5"/></g>
+      </g>
+      <circle cx="150" cy="150" r="9" fill="var(--teal2)" stroke="var(--gold)" stroke-width="2"/>
+     </g>
+    </svg>
+   </div>
+   <div class="qinfo">
+    <div class="deg" id="qdeg">—°</div>
+    <p data-t="qhint"></p>
+    <div class="chip" id="qdist"></div><br>
+    <button class="btn2" id="compass" data-t="compass"></button>
+    <p id="cmsg" style="font-size:14px"></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{display:flex;gap:14px;align-items:flex-start;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(13,63,65,.14)}
+.card .ci{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--teal2),var(--teal));color:var(--gold2)}
+.card .ci svg{width:28px;height:28px}
+.card b{display:block;font-family:var(--h);font-size:19px;line-height:1.4}
+.card i{display:block;font-style:normal;color:var(--mute);font-size:15px;line-height:1.55;margin-top:4px}
+.card em{display:block;font-style:normal;font:13px "Lora",serif;color:var(--gold);margin-top:6px;direction:ltr;text-align:start}
+</style>
+<section class="band" id="library" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5c3-1.5 6-1.5 9 0v15c-3-1.5-6-1.5-9 0zM21 5c-3-1.5-6-1.5-9 0v15c3-1.5 6-1.5 9 0z"/></svg><h2 data-t="library"></h2></div>
+  <div class="grid" id="cards"></div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+.steps li span.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--teal2);color:var(--gold2);display:grid;place-items:center;font:700 15px "Lora",serif}
+.pray-band{background:light-dark(#eef3f1,#0d2324)}
+</style>
+<section class="band pray-band" id="prayer">
+ <div class="wrap">
+  <div class="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c2 2 3 3.5 3 5H9c0-1.5 1-3 3-5z"/><path d="M6 21V11h12v10M10 21v-4a2 2 0 014 0v4M4 21h16"/></svg><h2 id="ptitle"></h2></div>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<style>
+.ins{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:8px}
+.ins .box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.ins .box h3{display:flex;gap:10px;align-items:center;margin:0 0 10px;font-family:"Lora",serif;font-size:18px;color:var(--teal2)}
+:root[data-theme=dark] .ins .box h3{color:var(--gold2)}
+.ins .box h3 svg{width:28px;height:28px;color:var(--gold)}
+.ins ol{margin:0;padding-inline-start:22px;color:var(--ink)}
+.ins li{margin:4px 0}
+.inslead{color:var(--mute);max-width:70ch;margin:-8px 0 16px}
+#instBtn{display:none;margin-bottom:16px}
+</style>
+<section class="band" id="install">
+ <div class="wrap">
+  <div class="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 7v7M9 11l3 3 3-3M10.5 18.5h3"/></svg><h2 id="insT"></h2></div>
+  <p class="inslead" id="insS"></p>
+  <button class="btn" id="instBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span id="insB"></span></button>
+  <div class="ins">
+   <div class="box"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 5h3"/></svg>iPhone · iPad</h3><ol id="insI"></ol></div>
+   <div class="box"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 19h2"/></svg>Android</h3><ol id="insA"></ol></div>
+   <div class="box"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Windows · Mac</h3><ol id="insP"></ol></div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--teal);color:#d7e3df;text-align:center;padding:30px 16px;font-size:15px}
+footer b{font-family:"Amiri",serif;color:var(--gold2);font-size:20px;display:block;margin-bottom:4px}
+footer .by{direction:rtl;font-family:"Noto Naskh Arabic",serif}
+</style>
+<footer>
+ <b lang="ar">وقف لمنصور بن سمار ولمن نشره واستخدمه</b>
+ <div id="fdua"></div>
+ <div class="by" lang="ar">إعداد : منصور الزهراني - mwae@hotmail.com</div>
+</footer>
+
+<script>
+{
+const T={"ar": {"sub": "مكتبة إسلامية ميسّرة — اضغط على أي أيقونة للانتقال", "dua": "اللهم اجعله خالصًا لوجهك الكريم، وانفع به كل من قرأه ونشره", "hisn": ["حصن المسلم", "أذكار الصباح والمساء والأدعية من الكتاب والسنة"], "quran": ["القرآن الكريم كاملًا", "المصحف كاملًا مع التفسير والترجمات"], "audio": ["تلاوات خاشعة", "استماع وتحميل التلاوات لكبار القراء"], "mushaf": ["مجمع الملك فهد", "طباعة المصحف الشريف وترجمات معانيه"], "ifta": ["الإفتاء — المملكة العربية السعودية", "الرئاسة العامة للبحوث العلمية والإفتاء"], "baz": ["الشيخ عبدالعزيز بن باز", "الموقع الرسمي: فتاوى ودروس ومؤلفات"], "uth": ["الشيخ محمد بن صالح العثيمين", "الموقع الرسمي: فتاوى وشروح ومحاضرات"], "pray": ["صفة الصلاة الصحيحة", "خطوات صلاة النبي صلى الله عليه وسلم — داخل هذا الملف"], "ptitle": "صفة صلاة النبي صلى الله عليه وسلم", "back": "→ العودة للصفحة الرئيسية", "src": "للاستزادة: موقع الشيخ ابن باز", "steps": ["الطهارة: توضأ وضوءًا كاملًا، واستقبل القبلة، وانوِ الصلاة بقلبك دون تلفّظ.", "تكبيرة الإحرام: قل «الله أكبر» رافعًا يديك حذو منكبيك أو أذنيك.", "ضع يدك اليمنى على اليسرى على صدرك، واقرأ دعاء الاستفتاح: «سبحانك اللهم وبحمدك...».", "استعذ وبسمل، ثم اقرأ سورة الفاتحة، ثم ما تيسّر من القرآن.", "الركوع: كبّر رافعًا يديك، واجعل ظهرك مستويًا، وقل «سبحان ربي العظيم» ثلاثًا.", "الرفع من الركوع: قل «سمع الله لمن حمده، ربنا ولك الحمد» رافعًا يديك.", "السجود: اسجد على الأعضاء السبعة، وقل «سبحان ربي الأعلى» ثلاثًا، وأكثر من الدعاء.", "الجلوس بين السجدتين: قل «ربِّ اغفر لي»، ثم اسجد السجدة الثانية كالأولى.", "صلِّ الركعة الثانية كالأولى، ثم اجلس للتشهد الأول بعد الركعتين.", "في التشهد الأخير: اقرأ التشهد والصلاة الإبراهيمية، واستعذ من أربع، ثم سلّم يمينًا ويسارًا."], "title": "وقف لمنصور بن سمار ولمن نشره واستخدمه"}, "en": {"title": "An endowment (waqf) for Mansour bin Samar and for everyone who shares and uses it", "sub": "A simple Islamic library — tap any icon to open it", "dua": "O Allah, make it sincerely for Your noble Face, and benefit everyone who reads and shares it", "hisn": ["Fortress of the Muslim", "Morning & evening adhkar and supplications from Qur'an and Sunnah"], "quran": ["The Complete Holy Qur'an", "The full Mushaf with tafsir and translations"], "audio": ["Moving Recitations", "Listen to and download renowned reciters"], "mushaf": ["King Fahd Qur'an Complex", "Printing of the Mushaf and translations of its meanings"], "ifta": ["Fatwa — Saudi Arabia", "General Presidency of Scholarly Research and Ifta"], "baz": ["Sheikh Abdulaziz Ibn Baz", "Official website: fatwas, lessons and books"], "uth": ["Sheikh Muhammad Ibn Uthaymeen", "Official website: fatwas, explanations and lectures"], "pray": ["How to Pray Correctly", "Steps of the Prophet's ﷺ prayer — inside this file"], "ptitle": "The Prophet's ﷺ Prayer", "back": "← Back to home page", "src": "Learn more: Sheikh Ibn Baz website", "steps": ["Purity: make complete wudu, face the Qiblah, and intend the prayer in your heart (without saying it aloud).", "Opening takbir: say «Allahu Akbar» raising your hands to shoulder or ear level.", "Place your right hand over your left on your chest and recite the opening supplication: «Subhanaka Allahumma wa bihamdik...».", "Seek refuge in Allah, say Bismillah, recite Al-Fatiha, then whatever is easy of the Qur'an.", "Ruku': say takbir raising your hands, keep your back level and say «Subhana Rabbiyal-'Azim» three times.", "Rising: say «Sami'a Allahu liman hamidah, Rabbana wa lakal-hamd» raising your hands.", "Sujud: prostrate on the seven parts, say «Subhana Rabbiyal-A'la» three times and supplicate much.", "Sit between the two prostrations saying «Rabbighfir li», then make the second prostration like the first.", "Pray the second rak'ah like the first, then sit for the first tashahhud after two rak'ahs.", "Final tashahhud: recite it with the Ibrahimi salah, seek refuge from the four trials, then give salam right and left."]}, "zh": {"title": "献给曼苏尔·本·萨马尔以及所有传播和使用它的人的瓦格夫（捐献）", "sub": "简明伊斯兰图书馆 — 点击任意图标即可打开", "dua": "主啊！求你使它纯为你的尊容，并使所有阅读和传播它的人受益", "hisn": ["穆斯林的堡垒", "出自《古兰经》和圣训的早晚记念与祈祷词"], "quran": ["完整的《古兰经》", "完整经文，附经注与多种译本"], "audio": ["感人的诵读", "收听并下载著名诵经家的诵读"], "mushaf": ["法赫德国王古兰经印刷厂", "印制《古兰经》及其意义的译本"], "ifta": ["教法裁决 — 沙特阿拉伯", "学术研究与教法裁决总署"], "baz": ["阿卜杜勒阿齐兹·本·巴兹谢赫", "官方网站：教法裁决、课程与著作"], "uth": ["穆罕默德·本·欧赛米尼谢赫", "官方网站：教法裁决、讲解与讲座"], "pray": ["正确的礼拜方式", "先知ﷺ礼拜的步骤 — 见本文件内"], "ptitle": "先知ﷺ的礼拜方式", "back": "← 返回主页", "src": "了解更多：本·巴兹谢赫网站", "steps": ["洁净：完整地做小净，朝向天房（朝向），心中举意礼拜（无需念出）。", "开端大赞：举双手至肩或耳旁，念「安拉乎艾克拜尔」。", "将右手放在左手上置于胸前，念开端祈祷：「苏布哈奈坎拉混麦，畏比哈目迪克……」。", "求护佑并念太斯米，诵读《开端章》，再诵读易记的经文。", "鞠躬：举手念大赞，背部平直，念「苏布哈奈，赖比耶里阿最目」三遍。", "起身：举手念「赛米安拉乎里曼哈米德，赖班纳畏莱克里哈目德」。", "叩头：以七个部位着地，念「苏布哈奈，赖比耶里艾尔拉」三遍，并多作祈祷。", "两次叩头之间坐下，念「赖比厄非尔里」，然后如第一次一样作第二次叩头。", "第二拜同第一拜，两拜之后坐下念第一次作证词。", "最后坐礼：念作证词和易卜拉欣祝福词，求护佑免于四种灾难，然后向右、向左道色兰。"]}, "ur": {"title": "منصور بن سمار اور اسے پھیلانے اور استعمال کرنے والوں کے لیے وقف", "sub": "آسان اسلامی لائبریری — کھولنے کے لیے کسی بھی آئیکن پر کلک کریں", "dua": "اے اللہ! اسے اپنی رضا کے لیے خالص بنا دے اور ہر پڑھنے اور پھیلانے والے کو اس سے نفع دے", "hisn": ["حصن المسلم", "قرآن و سنت سے صبح و شام کے اذکار اور دعائیں"], "quran": ["مکمل قرآن کریم", "مکمل مصحف، تفسیر اور تراجم کے ساتھ"], "audio": ["پُرسوز تلاوتیں", "مشہور قراء کی تلاوتیں سنیں اور ڈاؤن لوڈ کریں"], "mushaf": ["شاہ فہد قرآن کمپلیکس", "مصحف شریف کی طباعت اور اس کے معانی کے تراجم"], "ifta": ["افتاء — سعودی عرب", "علمی تحقیقات و افتاء کی جنرل پریزیڈنسی"], "baz": ["شیخ عبدالعزیز بن باز", "سرکاری ویب سائٹ: فتاویٰ، دروس اور تصانیف"], "uth": ["شیخ محمد بن صالح العثیمین", "سرکاری ویب سائٹ: فتاویٰ، شروح اور لیکچرز"], "pray": ["نماز کا صحیح طریقہ", "نبی صلی اللہ علیہ وسلم کی نماز کے مراحل — اسی فائل میں"], "ptitle": "نبی صلی اللہ علیہ وسلم کی نماز کا طریقہ", "back": "→ مرکزی صفحے پر واپس", "src": "مزید کے لیے: شیخ ابن باز کی ویب سائٹ", "steps": ["طہارت: مکمل وضو کریں، قبلہ رخ ہوں اور دل میں نماز کی نیت کریں (زبان سے ادا کیے بغیر)۔", "تکبیر تحریمہ: کندھوں یا کانوں تک ہاتھ اٹھا کر «اللہ اکبر» کہیں۔", "دایاں ہاتھ بائیں ہاتھ پر سینے پر رکھیں اور ثنا پڑھیں: «سبحانک اللہم وبحمدک...»۔", "تعوذ اور بسم اللہ پڑھیں، پھر سورۃ الفاتحہ اور اس کے بعد قرآن میں سے جو آسان ہو۔", "رکوع: ہاتھ اٹھا کر تکبیر کہیں، کمر سیدھی رکھیں اور تین بار «سبحان ربی العظیم» کہیں۔", "رکوع سے اٹھنا: ہاتھ اٹھا کر «سمع اللہ لمن حمدہ، ربنا ولک الحمد» کہیں۔", "سجدہ: سات اعضاء پر سجدہ کریں، تین بار «سبحان ربی الاعلیٰ» کہیں اور خوب دعا کریں۔", "دونوں سجدوں کے درمیان بیٹھ کر «رب اغفر لی» کہیں، پھر پہلے کی طرح دوسرا سجدہ کریں۔", "دوسری رکعت پہلی کی طرح پڑھیں، پھر دو رکعتوں کے بعد پہلے تشہد کے لیے بیٹھیں۔", "آخری تشہد: تشہد اور درود ابراہیمی پڑھیں، چار چیزوں سے پناہ مانگیں، پھر دائیں اور بائیں سلام پھیریں۔"]}, "fr": {"title": "Un waqf (legs pieux) pour Mansour bin Samar et pour tous ceux qui le diffusent et l'utilisent", "sub": "Une bibliothèque islamique simple — touchez une icône pour l'ouvrir", "dua": "Ô Allah, rends-le sincère pour Ta noble Face et profitable à tous ceux qui le lisent et le diffusent", "hisn": ["La Citadelle du Musulman", "Invocations du matin et du soir tirées du Coran et de la Sunna"], "quran": ["Le Saint Coran complet", "Le Mushaf complet avec exégèse et traductions"], "audio": ["Récitations émouvantes", "Écouter et télécharger les grands récitateurs"], "mushaf": ["Complexe du Roi Fahd", "Impression du Mushaf et traductions de ses sens"], "ifta": ["Fatwa — Arabie saoudite", "Présidence générale de la recherche scientifique et de l'Ifta"], "baz": ["Cheikh Abdelaziz Ibn Baz", "Site officiel : fatwas, cours et ouvrages"], "uth": ["Cheikh Muhammad Ibn Uthaymin", "Site officiel : fatwas, explications et conférences"], "pray": ["La prière correcte", "Les étapes de la prière du Prophète ﷺ — dans ce fichier"], "ptitle": "La prière du Prophète ﷺ", "back": "← Retour à l'accueil", "src": "En savoir plus : site du Cheikh Ibn Baz", "steps": ["Pureté : faites des ablutions complètes, orientez-vous vers la Qibla et formulez l'intention dans le cœur (sans la prononcer).", "Takbir d'ouverture : dites « Allahu Akbar » en levant les mains à hauteur des épaules ou des oreilles.", "Posez la main droite sur la gauche sur la poitrine et récitez l'invocation d'ouverture : « Subhanaka Allahumma wa bihamdik... ».", "Demandez refuge, dites la Basmala, récitez Al-Fatiha puis ce qui est facile du Coran.", "Ruku' : dites le takbir en levant les mains, dos droit, et dites trois fois « Subhana Rabbiyal-'Azim ».", "Redressement : dites « Sami'a Allahu liman hamidah, Rabbana wa lakal-hamd » en levant les mains.", "Sujud : prosternez-vous sur les sept membres, dites trois fois « Subhana Rabbiyal-A'la » et invoquez beaucoup.", "Asseyez-vous entre les deux prosternations en disant « Rabbighfir li », puis faites la seconde prosternation.", "Accomplissez la deuxième rak'a comme la première, puis asseyez-vous pour le premier tashahhud.", "Dernier tashahhud : récitez-le avec la prière abrahamique, demandez refuge contre les quatre épreuves, puis saluez à droite et à gauche."]}, "es": {"title": "Una dotación (waqf) para Mansour bin Samar y para todos los que la difundan y utilicen", "sub": "Una biblioteca islámica sencilla — toca cualquier icono para abrirlo", "dua": "Oh Allah, hazlo sinceramente por Tu noble Rostro y beneficia con él a todo el que lo lea y difunda", "hisn": ["La Fortaleza del Musulmán", "Recuerdos de la mañana y la tarde y súplicas del Corán y la Sunna"], "quran": ["El Sagrado Corán completo", "El Mushaf completo con exégesis y traducciones"], "audio": ["Recitaciones conmovedoras", "Escucha y descarga a los grandes recitadores"], "mushaf": ["Complejo del Rey Fahd", "Impresión del Mushaf y traducciones de sus significados"], "ifta": ["Fatwa — Arabia Saudí", "Presidencia General de Investigación Académica e Ifta"], "baz": ["Sheij Abdulaziz Ibn Baz", "Sitio oficial: fatwas, lecciones y libros"], "uth": ["Sheij Muhammad Ibn Uthaymin", "Sitio oficial: fatwas, explicaciones y conferencias"], "pray": ["La oración correcta", "Pasos de la oración del Profeta ﷺ — dentro de este archivo"], "ptitle": "La oración del Profeta ﷺ", "back": "← Volver al inicio", "src": "Más información: sitio del Sheij Ibn Baz", "steps": ["Pureza: realiza la ablución completa, oriéntate hacia la Qibla y haz la intención en el corazón (sin pronunciarla).", "Takbir inicial: di «Allahu Akbar» levantando las manos a la altura de los hombros u orejas.", "Coloca la mano derecha sobre la izquierda en el pecho y recita la súplica de apertura: «Subhanaka Allahumma wa bihamdik...».", "Busca refugio en Allah, di Bismillah, recita Al-Fatiha y luego lo que te sea fácil del Corán.", "Ruku': di el takbir levantando las manos, espalda recta, y di tres veces «Subhana Rabbiyal-'Azim».", "Al levantarte: di «Sami'a Allahu liman hamidah, Rabbana wa lakal-hamd» levantando las manos.", "Suyud: postérnate sobre los siete miembros, di tres veces «Subhana Rabbiyal-A'la» y suplica mucho.", "Siéntate entre las dos postraciones diciendo «Rabbighfir li» y luego haz la segunda postración.", "Reza la segunda rak'a como la primera y siéntate para el primer tashahhud tras dos rak'as.", "Tashahhud final: recítalo con la oración abrahámica, busca refugio de las cuatro pruebas y saluda a la derecha y a la izquierda."]}, "tr": {"title": "Mansur bin Semmar ve onu yayan ve kullanan herkes için bir vakıf", "sub": "Sade bir İslami kütüphane — açmak için herhangi bir simgeye dokunun", "dua": "Allah'ım! Bunu yalnızca Senin rızan için kıl ve okuyan, yayan herkesi bundan faydalandır", "hisn": ["Müslümanın Kalesi (Hısnu'l-Müslim)", "Kur'an ve Sünnet'ten sabah-akşam zikirleri ve dualar"], "quran": ["Kur'an-ı Kerim'in tamamı", "Tefsir ve meallerle birlikte tam Mushaf"], "audio": ["Huşu dolu tilavetler", "Ünlü kurraların tilavetlerini dinleyin ve indirin"], "mushaf": ["Kral Fahd Kur'an Kompleksi", "Mushaf baskısı ve anlamlarının tercümeleri"], "ifta": ["Fetva — Suudi Arabistan", "İlmî Araştırmalar ve İfta Genel Başkanlığı"], "baz": ["Şeyh Abdulaziz İbn Baz", "Resmî site: fetvalar, dersler ve eserler"], "uth": ["Şeyh Muhammed İbn Useymin", "Resmî site: fetvalar, şerhler ve konferanslar"], "pray": ["Doğru namaz kılınışı", "Peygamber'in ﷺ namazının adımları — bu dosyanın içinde"], "ptitle": "Peygamber'in ﷺ namazı", "back": "← Ana sayfaya dön", "src": "Daha fazlası: Şeyh İbn Baz sitesi", "steps": ["Temizlik: tam bir abdest alın, kıbleye yönelin ve kalben namaza niyet edin (dil ile söylemeden).", "İftitah tekbiri: ellerinizi omuz veya kulak hizasına kaldırarak «Allahu Ekber» deyin.", "Sağ elinizi sol elinizin üzerine göğsünüze koyun ve iftitah duasını okuyun: «Sübhâneke'llâhümme ve bi hamdik...».", "Eûzü ve Besmele çekin, Fatiha'yı, ardından Kur'an'dan kolayınıza geleni okuyun.", "Rükû: ellerinizi kaldırarak tekbir alın, sırtınızı düz tutun ve üç kez «Sübhâne Rabbiye'l-Azîm» deyin.", "Doğrulma: ellerinizi kaldırarak «Semi'allâhu limen hamideh, Rabbenâ ve leke'l-hamd» deyin.", "Secde: yedi uzuv üzerine secde edin, üç kez «Sübhâne Rabbiye'l-A'lâ» deyin ve çokça dua edin.", "İki secde arasında oturup «Rabbiğfir lî» deyin, sonra ikinci secdeyi birincisi gibi yapın.", "İkinci rekâtı birincisi gibi kılın, iki rekâttan sonra ilk teşehhüd için oturun.", "Son teşehhüd: teşehhüd ve salavât-ı İbrâhîmiyye okuyun, dört şeyden Allah'a sığının, sonra sağa ve sola selam verin."]}, "fa": {"title": "وقفی برای منصور بن سمار و برای هر کس که آن را نشر دهد و به کار گیرد", "sub": "کتابخانهٔ اسلامی ساده — برای باز کردن روی هر نماد بزنید", "dua": "پروردگارا! آن را خالصانه برای رضای خود قرار ده و هر خواننده و نشردهنده‌ای را از آن بهره‌مند ساز", "hisn": ["حصن المسلم (دژ مسلمان)", "اذکار صبح و شام و دعاها از قرآن و سنت"], "quran": ["قرآن کریم کامل", "مصحف کامل همراه با تفسیر و ترجمه‌ها"], "audio": ["تلاوت‌های خاشعانه", "گوش دادن و دانلود تلاوت قاریان برجسته"], "mushaf": ["مجتمع ملک فهد", "چاپ مصحف شریف و ترجمهٔ معانی آن"], "ifta": ["افتاء — عربستان سعودی", "ریاست عمومی پژوهش‌های علمی و افتاء"], "baz": ["شیخ عبدالعزیز بن باز", "وبسایت رسمی: فتواها، دروس و تألیفات"], "uth": ["شیخ محمد بن صالح عثیمین", "وبسایت رسمی: فتواها، شرح‌ها و سخنرانی‌ها"], "pray": ["روش صحیح نماز", "مراحل نماز پیامبر صلی الله علیه وسلم — داخل همین فایل"], "ptitle": "روش نماز پیامبر صلی الله علیه وسلم", "back": "→ بازگشت به صفحهٔ اصلی", "src": "برای مطالعهٔ بیشتر: وبسایت شیخ ابن باز", "steps": ["طهارت: وضوی کامل بگیرید، رو به قبله بایستید و در دل نیت نماز کنید (بدون به زبان آوردن).", "تکبیرة الاحرام: دست‌ها را تا شانه یا گوش بالا ببرید و «الله اکبر» بگویید.", "دست راست را روی دست چپ بر سینه بگذارید و دعای استفتاح را بخوانید: «سبحانک اللهم وبحمدک...».", "استعاذه و بسم الله بگویید، سورهٔ فاتحه و سپس آنچه از قرآن میسر است بخوانید.", "رکوع: با بالا بردن دست‌ها تکبیر بگویید، پشت را صاف نگه دارید و سه بار «سبحان ربی العظیم» بگویید.", "برخاستن از رکوع: با بالا بردن دست‌ها بگویید «سمع الله لمن حمده، ربنا ولک الحمد».", "سجده: بر هفت عضو سجده کنید، سه بار «سبحان ربی الأعلی» بگویید و بسیار دعا کنید.", "میان دو سجده بنشینید و «رب اغفر لی» بگویید، سپس سجدهٔ دوم را مانند اولی انجام دهید.", "رکعت دوم را مانند رکعت اول بخوانید و پس از دو رکعت برای تشهد اول بنشینید.", "تشهد آخر: تشهد و صلوات ابراهیمی را بخوانید، از چهار چیز پناه بجویید، سپس به راست و چپ سلام دهید."]}};
+const INS={
+"ar":{"title":"احفظ الموقع على جهازك","sub":"ثبّته مرة واحدة ليفتح كتطبيق من الشاشة الرئيسية أو سطح المكتب، وتعمل المواقيت حتى بدون إنترنت، ويصلك كل تحديث تلقائيًا.","btn":"تثبيت الآن","ios":["افتح الموقع في متصفح Safari","اضغط زر المشاركة ⬆️ أسفل الشاشة","اختر «إضافة إلى الشاشة الرئيسية» ثم «إضافة»"],"and":["افتح الموقع في متصفح Chrome","اضغط القائمة ⋮ أعلى الشاشة","اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»"],"pc":["افتح الموقع في Chrome أو Edge","اضغط أيقونة التثبيت ⊕ في شريط العنوان","اضغط «تثبيت» فيظهر الاختصار على سطح المكتب"],"ok":"تم التثبيت — جزاك الله خيرًا"},
+"en":{"title":"Save the site on your device","sub":"Install it once and it opens like an app from your home screen or desktop, prayer times work offline, and updates arrive automatically.","btn":"Install now","ios":["Open the site in Safari","Tap the Share button ⬆️ at the bottom","Choose “Add to Home Screen”, then “Add”"],"and":["Open the site in Chrome","Tap the menu ⋮ at the top","Choose “Install app” or “Add to Home screen”"],"pc":["Open the site in Chrome or Edge","Click the install icon ⊕ in the address bar","Click “Install” — a shortcut appears on your desktop"],"ok":"Installed — may Allah reward you"},
+"zh":{"title":"将网站保存到您的设备","sub":"安装一次后即可像应用一样从主屏幕或桌面打开，离线也能显示礼拜时间，并自动获取更新。","btn":"立即安装","ios":["在 Safari 中打开网站","点击底部的分享按钮 ⬆️","选择「添加到主屏幕」，然后点「添加」"],"and":["在 Chrome 中打开网站","点击顶部菜单 ⋮","选择「安装应用」或「添加到主屏幕」"],"pc":["在 Chrome 或 Edge 中打开网站","点击地址栏中的安装图标 ⊕","点击「安装」，桌面上将出现快捷方式"],"ok":"已安装 — 愿真主赐福"},
+"ur":{"title":"ویب سائٹ اپنے آلے پر محفوظ کریں","sub":"ایک بار انسٹال کریں، یہ ہوم اسکرین یا ڈیسک ٹاپ سے ایپ کی طرح کھلے گی، اوقات بغیر انٹرنیٹ بھی دکھیں گے اور اپڈیٹس خود آئیں گی۔","btn":"ابھی انسٹال کریں","ios":["ویب سائٹ Safari میں کھولیں","نیچے شیئر بٹن ⬆️ دبائیں","«Add to Home Screen» منتخب کریں پھر «Add»"],"and":["ویب سائٹ Chrome میں کھولیں","اوپر مینو ⋮ دبائیں","«Install app» یا «Add to Home screen» منتخب کریں"],"pc":["ویب سائٹ Chrome یا Edge میں کھولیں","ایڈریس بار میں انسٹال آئیکن ⊕ دبائیں","«Install» دبائیں، ڈیسک ٹاپ پر شارٹ کٹ آ جائے گا"],"ok":"انسٹال ہو گئی — جزاک اللہ خیرا"},
+"fr":{"title":"Enregistrez le site sur votre appareil","sub":"Installez-le une fois : il s'ouvre comme une application depuis l'écran d'accueil ou le bureau, les horaires fonctionnent hors ligne et les mises à jour arrivent automatiquement.","btn":"Installer","ios":["Ouvrez le site dans Safari","Touchez le bouton Partager ⬆️ en bas","Choisissez « Sur l'écran d'accueil » puis « Ajouter »"],"and":["Ouvrez le site dans Chrome","Touchez le menu ⋮ en haut","Choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil »"],"pc":["Ouvrez le site dans Chrome ou Edge","Cliquez sur l'icône d'installation ⊕ dans la barre d'adresse","Cliquez sur « Installer » : un raccourci apparaît sur le bureau"],"ok":"Installé — qu'Allah vous récompense"},
+"es":{"title":"Guarda el sitio en tu dispositivo","sub":"Instálalo una vez y se abrirá como una app desde la pantalla de inicio o el escritorio; los horarios funcionan sin internet y las actualizaciones llegan solas.","btn":"Instalar ahora","ios":["Abre el sitio en Safari","Pulsa el botón Compartir ⬆️ abajo","Elige «Añadir a pantalla de inicio» y luego «Añadir»"],"and":["Abre el sitio en Chrome","Pulsa el menú ⋮ arriba","Elige «Instalar app» o «Añadir a pantalla de inicio»"],"pc":["Abre el sitio en Chrome o Edge","Haz clic en el icono de instalar ⊕ en la barra de direcciones","Pulsa «Instalar»: aparecerá un acceso directo en el escritorio"],"ok":"Instalado — que Allah te recompense"},
+"tr":{"title":"Siteyi cihazınıza kaydedin","sub":"Bir kez yükleyin; ana ekrandan veya masaüstünden uygulama gibi açılır, vakitler internetsiz de çalışır ve güncellemeler otomatik gelir.","btn":"Şimdi yükle","ios":["Siteyi Safari'de açın","Alttaki Paylaş düğmesine ⬆️ dokunun","“Ana Ekrana Ekle”yi, ardından “Ekle”yi seçin"],"and":["Siteyi Chrome'da açın","Üstteki menüye ⋮ dokunun","“Uygulamayı yükle” veya “Ana ekrana ekle”yi seçin"],"pc":["Siteyi Chrome veya Edge'de açın","Adres çubuğundaki yükle simgesine ⊕ tıklayın","“Yükle”ye tıklayın; masaüstünde kısayol oluşur"],"ok":"Yüklendi — Allah razı olsun"},
+"fa":{"title":"سایت را روی دستگاه خود ذخیره کنید","sub":"یک بار نصب کنید تا مانند برنامه از صفحهٔ اصلی یا دسکتاپ باز شود، اوقات بدون اینترنت هم کار کند و به‌روزرسانی‌ها خودکار برسد.","btn":"نصب کنید","ios":["سایت را در Safari باز کنید","دکمهٔ اشتراک‌گذاری ⬆️ پایین صفحه را بزنید","«Add to Home Screen» و سپس «Add» را بزنید"],"and":["سایت را در Chrome باز کنید","منوی ⋮ بالای صفحه را بزنید","«نصب برنامه» یا «افزودن به صفحهٔ اصلی» را انتخاب کنید"],"pc":["سایت را در Chrome یا Edge باز کنید","روی نماد نصب ⊕ در نوار آدرس کلیک کنید","«نصب» را بزنید تا میان‌بر روی دسکتاپ ظاهر شود"],"ok":"نصب شد — جزاک الله خیرا"}
+}
+;
+const LANGS=["ar","en","zh","ur","fr","es","tr","fa"];
+const NAMES={ar:"العربية",en:"English",zh:"中文",ur:"اردو",fr:"Français",es:"Español",tr:"Türkçe",fa:"فارسی"};
+const RTL=["ar","ur","fa"];
+const U={
+ar:{brandname:"وقف منصور بن سمار",next:"الصلاة القادمة",left:"الوقت المتبقي",fajr:"الفجر",sunrise:"الشروق",dhuhr:"الظهر",jumuah:"الجمعة",asr:"العصر",maghrib:"المغرب",isha:"العشاء",locate:"حدِّد موقعي",locating:"جارٍ تحديد الموقع…",denied:"تعذّر تحديد الموقع تلقائيًا — اختر مدينتك من القائمة",near:"موقعك الحالي — بالقرب من",auto:"تم الاختيار حسب منطقتك الزمنية",qibla:"اتجاه القبلة",qhint:"درجة من الشمال باتجاه عقارب الساعة. وجّه الهاتف حتى يشير السهم الذهبي إلى الأعلى.",compass:"تفعيل البوصلة",nocompass:"البوصلة غير متاحة هنا؛ افتح الموقع على الجوال للاستخدام الحي.",km:"كم إلى الكعبة المشرفة",library:"المكتبة الإسلامية",asrStd:"العصر: الجمهور",asrHan:"العصر: الحنفي"},
+en:{brandname:"Waqf of Mansour bin Samar",next:"Next prayer",left:"Time remaining",fajr:"Fajr",sunrise:"Sunrise",dhuhr:"Dhuhr",jumuah:"Jumu'ah",asr:"Asr",maghrib:"Maghrib",isha:"Isha",locate:"Locate me",locating:"Locating…",denied:"Couldn't detect your location — choose your city from the list",near:"Your location — near",auto:"Chosen from your time zone",qibla:"Qibla direction",qhint:"degrees from north, clockwise. Turn your phone until the golden arrow points straight up.",compass:"Enable compass",nocompass:"Compass isn't available here; open the site on a phone for live use.",km:"km to the Holy Kaaba",library:"Islamic library",asrStd:"Asr: standard",asrHan:"Asr: Hanafi"},
+zh:{brandname:"曼苏尔·本·萨马尔瓦格夫",next:"下一次礼拜",left:"剩余时间",fajr:"晨礼",sunrise:"日出",dhuhr:"晌礼",jumuah:"聚礼",asr:"晡礼",maghrib:"昏礼",isha:"宵礼",locate:"定位我的位置",locating:"正在定位…",denied:"无法自动定位 — 请从列表中选择城市",near:"您的位置 — 靠近",auto:"根据您的时区选择",qibla:"朝向（基布拉）",qhint:"度，自北顺时针。转动手机，直到金色箭头指向正上方。",compass:"启用指南针",nocompass:"此处无法使用指南针；请在手机上打开网站。",km:"公里至天房",library:"伊斯兰图书馆",asrStd:"晡礼：多数派",asrHan:"晡礼：哈乃斐"},
+ur:{brandname:"وقف منصور بن سمار",next:"اگلی نماز",left:"باقی وقت",fajr:"فجر",sunrise:"طلوع آفتاب",dhuhr:"ظہر",jumuah:"جمعہ",asr:"عصر",maghrib:"مغرب",isha:"عشاء",locate:"میرا مقام معلوم کریں",locating:"مقام معلوم کیا جا رہا ہے…",denied:"مقام خودکار طور پر معلوم نہ ہو سکا — فہرست سے اپنا شہر منتخب کریں",near:"آپ کا مقام — قریب",auto:"آپ کے ٹائم زون کے مطابق منتخب",qibla:"قبلہ کی سمت",qhint:"درجے شمال سے گھڑی کی سمت میں۔ فون کو گھمائیں یہاں تک کہ سنہری تیر سیدھا اوپر ہو۔",compass:"قطب نما فعال کریں",nocompass:"یہاں قطب نما دستیاب نہیں؛ براہِ راست استعمال کے لیے موبائل پر کھولیں۔",km:"کلومیٹر کعبہ شریف تک",library:"اسلامی لائبریری",asrStd:"عصر: جمہور",asrHan:"عصر: حنفی"},
+fr:{brandname:"Waqf de Mansour bin Samar",next:"Prochaine prière",left:"Temps restant",fajr:"Fajr",sunrise:"Lever du soleil",dhuhr:"Dhuhr",jumuah:"Joumou'a",asr:"Asr",maghrib:"Maghrib",isha:"Isha",locate:"Me localiser",locating:"Localisation…",denied:"Localisation impossible — choisissez votre ville dans la liste",near:"Votre position — près de",auto:"Choisi selon votre fuseau horaire",qibla:"Direction de la Qibla",qhint:"degrés depuis le nord, sens horaire. Tournez le téléphone jusqu'à ce que la flèche dorée pointe vers le haut.",compass:"Activer la boussole",nocompass:"Boussole indisponible ici ; ouvrez le site sur un téléphone.",km:"km jusqu'à la Kaaba",library:"Bibliothèque islamique",asrStd:"Asr : majorité",asrHan:"Asr : hanafite"},
+es:{brandname:"Waqf de Mansour bin Samar",next:"Próxima oración",left:"Tiempo restante",fajr:"Fajr",sunrise:"Amanecer",dhuhr:"Dhuhr",jumuah:"Yumu'a",asr:"Asr",maghrib:"Maghrib",isha:"Isha",locate:"Ubicarme",locating:"Ubicando…",denied:"No se pudo detectar la ubicación — elige tu ciudad en la lista",near:"Tu ubicación — cerca de",auto:"Elegido según tu zona horaria",qibla:"Dirección de la Qibla",qhint:"grados desde el norte, en sentido horario. Gira el teléfono hasta que la flecha dorada apunte hacia arriba.",compass:"Activar brújula",nocompass:"La brújula no está disponible aquí; abre el sitio en un teléfono.",km:"km hasta la Kaaba",library:"Biblioteca islámica",asrStd:"Asr: mayoría",asrHan:"Asr: hanafí"},
+tr:{brandname:"Mansur bin Semmar Vakfı",next:"Sıradaki namaz",left:"Kalan süre",fajr:"İmsak",sunrise:"Güneş",dhuhr:"Öğle",jumuah:"Cuma",asr:"İkindi",maghrib:"Akşam",isha:"Yatsı",locate:"Konumumu bul",locating:"Konum bulunuyor…",denied:"Konum otomatik bulunamadı — listeden şehrinizi seçin",near:"Konumunuz — yakın:",auto:"Saat diliminize göre seçildi",qibla:"Kıble yönü",qhint:"derece, kuzeyden saat yönünde. Altın ok tam yukarıyı gösterene kadar telefonu çevirin.",compass:"Pusulayı etkinleştir",nocompass:"Pusula burada kullanılamıyor; siteyi telefonda açın.",km:"km Kâbe'ye",library:"İslami kütüphane",asrStd:"İkindi: cumhur",asrHan:"İkindi: Hanefi"},
+fa:{brandname:"وقف منصور بن سمار",next:"نماز بعدی",left:"زمان باقی‌مانده",fajr:"صبح",sunrise:"طلوع آفتاب",dhuhr:"ظهر",jumuah:"جمعه",asr:"عصر",maghrib:"مغرب",isha:"عشاء",locate:"موقعیت من",locating:"در حال یافتن موقعیت…",denied:"موقعیت به‌طور خودکار پیدا نشد — شهر خود را از فهرست انتخاب کنید",near:"موقعیت شما — نزدیک",auto:"بر اساس منطقهٔ زمانی شما انتخاب شد",qibla:"جهت قبله",qhint:"درجه از شمال در جهت عقربه‌های ساعت. گوشی را بچرخانید تا پیکان طلایی رو به بالا باشد.",compass:"فعال‌سازی قطب‌نما",nocompass:"قطب‌نما اینجا در دسترس نیست؛ سایت را با گوشی باز کنید.",km:"کیلومتر تا کعبه",library:"کتابخانهٔ اسلامی",asrStd:"عصر: جمهور",asrHan:"عصر: حنفی"}};
+
+const S='fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"';
+const PI={
+fajr:`<svg viewBox="0 0 24 24" ${S}><path d="M3 18h18M6 18a6 6 0 0112 0"/><path d="M17 4l.6 1.4L19 6l-1.4.6L17 8l-.6-1.4L15 6l1.4-.6z"/><path d="M5 21h14"/></svg>`,
+sunrise:`<svg viewBox="0 0 24 24" ${S}><path d="M3 18h18M7 18a5 5 0 0110 0"/><path d="M12 3v5M9 6l3-3 3 3M4.5 11l1.5 1M19.5 11L18 12"/></svg>`,
+dhuhr:`<svg viewBox="0 0 24 24" ${S}><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>`,
+asr:`<svg viewBox="0 0 24 24" ${S}><circle cx="15" cy="9" r="4"/><path d="M15 2.5v1.5M21.5 9H20M19.6 4.4l-1 1M19.6 13.6l-1-1"/><path d="M3 20h18M6 20l4-6"/></svg>`,
+maghrib:`<svg viewBox="0 0 24 24" ${S}><path d="M3 16h18M7 16a5 5 0 0110 0"/><path d="M12 8V3M9 6l3 3 3-3M6 20h12"/></svg>`,
+isha:`<svg viewBox="0 0 24 24" ${S}><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"/><path d="M17 3l.5 1.2 1.2.5-1.2.5L17 6.4l-.5-1.2-1.2-.5 1.2-.5z"/></svg>`};
+const CI={
+hisn:`<svg viewBox="0 0 24 24" ${S}><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>`,
+quran:`<svg viewBox="0 0 24 24" ${S}><path d="M3 5c3-1.5 6-1.5 9 0v15c-3-1.5-6-1.5-9 0zM21 5c-3-1.5-6-1.5-9 0v15c3-1.5 6-1.5 9 0z"/></svg>`,
+audio:`<svg viewBox="0 0 24 24" ${S}><path d="M4 14v-2a8 8 0 0116 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg>`,
+mushaf:`<svg viewBox="0 0 24 24" ${S}><path d="M5 3h11l3 3v15H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>`,
+ifta:`<svg viewBox="0 0 24 24" ${S}><path d="M3 21h18M5 21V10M19 21V10M9 21v-6h6v6"/><path d="M12 3a5 5 0 015 5v2H7V8a5 5 0 015-5z"/></svg>`,
+baz:`<svg viewBox="0 0 24 24" ${S}><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/></svg>`,
+uth:`<svg viewBox="0 0 24 24" ${S}><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg>`,
+pray:`<svg viewBox="0 0 24 24" ${S}><path d="M12 2c2 2 3 3.5 3 5H9c0-1.5 1-3 3-5z"/><path d="M6 21V11h12v10M10 21v-4a2 2 0 014 0v4M4 21h16"/></svg>`};
+const ORDER=["quran","hisn","audio","mushaf","pray","ifta","baz","uth"];
+const link=(k,l)=>({hisn:"https://www.hisnmuslim.com/",quran:"https://quran.com/"+l,audio:"https://www.mp3quran.net/",mushaf:"https://qurancomplex.gov.sa/",ifta:"https://www.alifta.gov.sa/",baz:"https://binbaz.org.sa/",uth:"https://binothaimeen.net/",pray:"#prayer"})[k];
+
+// [ar, en, lat, lng, tz]
+const CITIES=[
+["مكة المكرمة","Makkah",21.4225,39.8262,"Asia/Riyadh"],["المدينة المنورة","Madinah",24.4686,39.6142,"Asia/Riyadh"],["جدة","Jeddah",21.5433,39.1728,"Asia/Riyadh"],["الرياض","Riyadh",24.7136,46.6753,"Asia/Riyadh"],["الدمام","Dammam",26.4207,50.0888,"Asia/Riyadh"],["الطائف","Taif",21.2703,40.4158,"Asia/Riyadh"],["أبها","Abha",18.2164,42.5053,"Asia/Riyadh"],["تبوك","Tabuk",28.3838,36.5550,"Asia/Riyadh"],["بريدة","Buraydah",26.3260,43.9750,"Asia/Riyadh"],["جازان","Jazan",16.8892,42.5511,"Asia/Riyadh"],["حائل","Hail",27.5114,41.7208,"Asia/Riyadh"],["نجران","Najran",17.4924,44.1277,"Asia/Riyadh"],
+["دبي","Dubai",25.2048,55.2708,"Asia/Dubai"],["أبوظبي","Abu Dhabi",24.4539,54.3773,"Asia/Dubai"],["الدوحة","Doha",25.2854,51.5310,"Asia/Qatar"],["الكويت","Kuwait City",29.3759,47.9774,"Asia/Kuwait"],["المنامة","Manama",26.2285,50.5860,"Asia/Bahrain"],["مسقط","Muscat",23.5880,58.3829,"Asia/Muscat"],["صنعاء","Sanaa",15.3694,44.1910,"Asia/Aden"],["عمّان","Amman",31.9454,35.9284,"Asia/Amman"],["القدس","Al-Quds",31.7683,35.2137,"Asia/Jerusalem"],["بغداد","Baghdad",33.3152,44.3661,"Asia/Baghdad"],["دمشق","Damascus",33.5138,36.2765,"Asia/Damascus"],["بيروت","Beirut",33.8938,35.5018,"Asia/Beirut"],["القاهرة","Cairo",30.0444,31.2357,"Africa/Cairo"],["الخرطوم","Khartoum",15.5007,32.5599,"Africa/Khartoum"],["الرباط","Rabat",34.0209,-6.8416,"Africa/Casablanca"],["الجزائر","Algiers",36.7538,3.0588,"Africa/Algiers"],["تونس","Tunis",36.8065,10.1815,"Africa/Tunis"],["طرابلس","Tripoli",32.8872,13.1913,"Africa/Tripoli"],["مقديشو","Mogadishu",2.0469,45.3182,"Africa/Mogadishu"],["لاغوس","Lagos",6.5244,3.3792,"Africa/Lagos"],["نيروبي","Nairobi",-1.2921,36.8219,"Africa/Nairobi"],
+["إسطنبول","Istanbul",41.0082,28.9784,"Europe/Istanbul"],["أنقرة","Ankara",39.9334,32.8597,"Europe/Istanbul"],["طهران","Tehran",35.6892,51.3890,"Asia/Tehran"],["كابل","Kabul",34.5553,69.2075,"Asia/Kabul"],["كراتشي","Karachi",24.8607,67.0011,"Asia/Karachi"],["لاهور","Lahore",31.5204,74.3587,"Asia/Karachi"],["إسلام آباد","Islamabad",33.6844,73.0479,"Asia/Karachi"],["دلهي","Delhi",28.6139,77.2090,"Asia/Kolkata"],["مومباي","Mumbai",19.0760,72.8777,"Asia/Kolkata"],["دكا","Dhaka",23.8103,90.4125,"Asia/Dhaka"],["جاكرتا","Jakarta",-6.2088,106.8456,"Asia/Jakarta"],["كوالالمبور","Kuala Lumpur",3.1390,101.6869,"Asia/Kuala_Lumpur"],["بكين","Beijing",39.9042,116.4074,"Asia/Shanghai"],["شنغهاي","Shanghai",31.2304,121.4737,"Asia/Shanghai"],["أورومتشي","Urumqi",43.8256,87.6168,"Asia/Urumqi"],["طوكيو","Tokyo",35.6762,139.6503,"Asia/Tokyo"],
+["لندن","London",51.5074,-0.1278,"Europe/London"],["باريس","Paris",48.8566,2.3522,"Europe/Paris"],["مدريد","Madrid",40.4168,-3.7038,"Europe/Madrid"],["برلين","Berlin",52.5200,13.4050,"Europe/Berlin"],["روما","Rome",41.9028,12.4964,"Europe/Rome"],["موسكو","Moscow",55.7558,37.6173,"Europe/Moscow"],["بروكسل","Brussels",50.8503,4.3517,"Europe/Brussels"],["نيويورك","New York",40.7128,-74.0060,"America/New_York"],["شيكاغو","Chicago",41.8781,-87.6298,"America/Chicago"],["لوس أنجلوس","Los Angeles",34.0522,-118.2437,"America/Los_Angeles"],["تورونتو","Toronto",43.6532,-79.3832,"America/Toronto"],["مكسيكو","Mexico City",19.4326,-99.1332,"America/Mexico_City"],["بوينس آيرس","Buenos Aires",-34.6037,-58.3816,"America/Argentina/Buenos_Aires"],["سيدني","Sydney",-33.8688,151.2093,"Australia/Sydney"]];
+
+const METHODS={makkah:{n:"Umm al-Qura · أم القرى",fajr:18.5,isha:"90"},mwl:{n:"Muslim World League · رابطة العالم الإسلامي",fajr:18,isha:17},isna:{n:"ISNA · North America",fajr:15,isha:15},egypt:{n:"Egyptian Authority · الهيئة المصرية",fajr:19.5,isha:17.5},karachi:{n:"Karachi · جامعة كراتشي",fajr:18,isha:18},turkey:{n:"Diyanet · Türkiye",fajr:18,isha:17},tehran:{n:"Tehran · طهران",fajr:17.7,isha:14,maghrib:4.5}};
+const tzMethod=tz=>/Riyadh|Dubai|Qatar|Kuwait|Bahrain|Muscat|Aden/.test(tz)?"makkah":/Cairo|Khartoum|Tripoli|Damascus|Beirut|Amman|Baghdad|Jerusalem/.test(tz)?"egypt":/Karachi|Kolkata|Dhaka|Kabul/.test(tz)?"karachi":/^America/.test(tz)?"isna":/Istanbul/.test(tz)?"turkey":/Tehran/.test(tz)?"tehran":"mwl";
+const tzAsr=tz=>/Karachi|Kolkata|Dhaka|Kabul/.test(tz)?2:1;
+
+// --- astronomy (PrayTimes algorithm) ---
+const rad=d=>d*Math.PI/180,deg=r=>r*180/Math.PI;
+const fix=(a,b)=>{a=a-b*Math.floor(a/b);return a<0?a+b:a};
+const dsin=d=>Math.sin(rad(d)),dcos=d=>Math.cos(rad(d)),dtan=d=>Math.tan(rad(d));
+const darcsin=x=>deg(Math.asin(x)),darccos=x=>deg(Math.acos(x)),darctan2=(y,x)=>deg(Math.atan2(y,x)),darccot=x=>deg(Math.atan(1/x));
+function julian(y,m,d){if(m<=2){y-=1;m+=12}const A=Math.floor(y/100),B=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+B-1524.5}
+function sun(jd){const D=jd-2451545,g=fix(357.529+.98560028*D,360),q=fix(280.459+.98564736*D,360),L=fix(q+1.915*dsin(g)+.020*dsin(2*g),360),e=23.439-.00000036*D,RA=darctan2(dcos(e)*dsin(L),dcos(L))/15;return{decl:darcsin(dsin(e)*dsin(L)),eqt:q/15-fix(RA,24)}}
+function times(y,m,d,lat,lng,mk,asrF,ramadan){
+ const M=METHODS[mk],jd=julian(y,m,d)-lng/(15*24);
+ const mid=t=>fix(12-sun(jd+t).eqt,24);
+ const ang=(a,t,ccw)=>{const dc=sun(jd+t).decl,n=mid(t),T=darccos((-dsin(a)-dsin(dc)*dsin(lat))/(dcos(dc)*dcos(lat)))/15;return n+(ccw?-T:T)};
+ const asrT=(f,t)=>{const dc=sun(jd+t).decl;return ang(-darccot(f+dtan(Math.abs(lat-dc))),t)};
+ let r={fajr:ang(M.fajr,5/24,1),sunrise:ang(.833,6/24,1),dhuhr:mid(12/24),asr:asrT(asrF,13/24),sunset:ang(.833,18/24),isha:0};
+ r.maghrib=M.maghrib?ang(M.maghrib,18/24):r.sunset;
+ if(typeof M.isha==="string")r.isha=r.maghrib+(ramadan?120:+M.isha)/60;else r.isha=ang(M.isha,18/24);
+ const night=24+r.sunrise-r.sunset;
+ if(isNaN(r.fajr)||r.sunrise-r.fajr>M.fajr/60*night)r.fajr=r.sunrise-M.fajr/60*night;
+ if(typeof M.isha!=="string"&&(isNaN(r.isha)||r.isha-r.sunset>M.isha/60*night))r.isha=r.sunset+M.isha/60*night;
+ const out={};for(const k of ["fajr","sunrise","dhuhr","asr","maghrib","isha"])out[k]=r[k]-lng/15+(k==="dhuhr"?1/60:0);
+ return out}
+function qibla(lat,lng){const p=rad(lat),k=rad(21.4225),dl=rad(39.8262-lng);return fix(deg(Math.atan2(Math.sin(dl),Math.cos(p)*Math.tan(k)-Math.sin(p)*Math.cos(dl))),360)}
+function dist(a,b,c,d){const R=6371,x=rad(c-a),y=rad(d-b),h=Math.sin(x/2)**2+Math.cos(rad(a))*Math.cos(rad(c))*Math.sin(y/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+
+// --- state ---
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const devTZ=Intl.DateTimeFormat().resolvedOptions().timeZone||"Asia/Riyadh";
+let lang=store.get("w_lang")||"ar";if(!LANGS.includes(lang))lang="ar";
+let place=null,method=store.get("w_method"),asrF=+(store.get("w_asr")||0),status="";
+try{place=JSON.parse(store.get("w_place")||"null")}catch(e){}
+if(!place){const c=CITIES.find(c=>c[4]===devTZ)||CITIES[0];place={lat:c[2],lng:c[3],tz:c[4],city:CITIES.indexOf(c),auto:1}}
+if(!method)method=tzMethod(place.tz);
+if(!asrF)asrF=tzAsr(place.tz);
+const $=id=>document.getElementById(id);
+const u=k=>(U[lang]||U.en)[k];
+
+function ymdIn(date,tz){const p=new Intl.DateTimeFormat("en-US",{timeZone:tz,year:"numeric",month:"numeric",day:"numeric"}).formatToParts(date);const g=t=>+p.find(x=>x.type===t).value;return[g("year"),g("month"),g("day")]}
+function dayTimes(off){const now=new Date(Date.now()+off*864e5),[y,m,d]=ymdIn(now,place.tz);let ram=false;try{ram=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{month:"numeric",timeZone:place.tz}).format(now).replace(/\D/g,"")==="9"}catch(e){}const h=times(y,m,d,place.lat,place.lng,method,asrF,ram),base=Date.UTC(y,m-1,d),o={};for(const k in h)o[k]=new Date(base+h[k]*36e5);return o}
+const loc=(cal)=>lang==="ar"?"ar-SA-u-"+(cal?"ca-islamic-umalqura-":"")+"nu-latn":lang+(cal?"-u-ca-islamic-umalqura":"");
+const fmtT=dt=>new Intl.DateTimeFormat(loc(),{hour:"numeric",minute:"2-digit",timeZone:place.tz}).format(dt);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+
+function renderStatic(){
+ const t=T[lang],dir=RTL.includes(lang)?"rtl":"ltr";
+ document.documentElement.lang=lang;document.documentElement.dir=dir;
+ $("langs").innerHTML=LANGS.map(l=>`<button lang="${l}" data-l="${l}" aria-pressed="${l===lang}">${NAMES[l]}</button>`).join("");
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=u(e.dataset.t));
+ $("trTitle").textContent=lang==="ar"?t.dua:t.title;
+ $("fdua").textContent=t.dua;
+ $("cards").innerHTML=ORDER.map(k=>{const h=link(k,lang),ext=h.startsWith("http");return`<a class="card" href="${h}"${ext?' target="_blank" rel="noopener"':""}><span class="ci">${CI[k]}</span><span><b>${esc(t[k][0])}</b><i>${esc(t[k][1])}</i>${ext?`<em>${h.replace(/^https:\/\/(www\.)?/,"").replace(/\/$/,"")}</em>`:""}</span></a>`}).join("");
+ $("ptitle").textContent=t.ptitle;
+ $("steps").innerHTML=t.steps.map((s,i)=>`<li><span class="n">${i+1}</span><span>${esc(s)}</span></li>`).join("");
+ $("city").innerHTML=(place.city==null?`<option value="gps">📍 ${place.lat.toFixed(3)}, ${place.lng.toFixed(3)}</option>`:"")+CITIES.map((c,i)=>`<option value="${i}">${RTL.includes(lang)?c[0]:c[1]}</option>`).join("");
+ $("city").value=place.city==null?"gps":String(place.city);
+ $("method").innerHTML=Object.entries(METHODS).map(([k,m])=>`<option value="${k}">${m.n}</option>`).join("");$("method").value=method;
+ $("asr").innerHTML=`<option value="1">${u("asrStd")}</option><option value="2">${u("asrHan")}</option>`;$("asr").value=String(asrF);
+ const I=INS[lang];$("insT").textContent=I.title;$("insS").textContent=I.sub;$("insB").textContent=I.btn;
+ for(const[id,k]of[["insI","ios"],["insA","and"],["insP","pc"]])$(id).innerHTML=I[k].map(x=>`<li>${esc(x)}</li>`).join("");
+ renderPlace();tick()}
+function renderPlace(){
+ let w;if(place.city==null){const n=CITIES.reduce((b,c)=>{const dd=dist(place.lat,place.lng,c[2],c[3]);return dd<b[0]?[dd,c]:b},[1e9,null])[1];w=`${u("near")} ${RTL.includes(lang)?n[0]:n[1]}`}else{const c=CITIES[place.city];w=(RTL.includes(lang)?c[0]:c[1])+(place.auto?` — ${u("auto")}`:"")}
+ $("where").textContent=status||w;
+ const q=qibla(place.lat,place.lng);$("qdeg").textContent=q.toFixed(1)+"°";$("needle").setAttribute("transform",`rotate(${q} 150 150)`);
+ $("qdist").textContent=Math.round(dist(place.lat,place.lng,21.4225,39.8262)).toLocaleString(loc())+" "+u("km")}
+let today=null,todayKey="";
+function tick(){
+ const now=new Date(),key=ymdIn(now,place.tz).join("-")+method+asrF+place.lat+place.lng;
+ if(key!==todayKey){today=dayTimes(0);todayKey=key}
+ const order=["fajr","sunrise","dhuhr","asr","maghrib","isha"];
+ let nk=order.find(k=>k!=="sunrise"&&today[k]>now),nt;
+ if(nk)nt=today[nk];else{nk="fajr";nt=dayTimes(1).fajr}
+ const fri=new Intl.DateTimeFormat("en-US",{weekday:"short",timeZone:place.tz}).format(now)==="Fri";
+ const label=k=>k==="dhuhr"&&fri?u("jumuah"):u(k);
+ const cur=[...order].reverse().find(k=>k!=="sunrise"&&today[k]<=now);
+ $("rows").innerHTML=order.map(k=>`<div class="row${k===nk?" now":""}${today[k]<=now&&k!==cur?" past":""}"><span class="ic">${PI[k]}</span><b>${label(k)}</b><span class="t">${fmtT(today[k])}</span></div>`).join("");
+ $("nextName").textContent=label(nk);$("nextAt").textContent=fmtT(nt);
+ const s=Math.max(0,Math.floor((nt-now)/1e3)),p=n=>String(n).padStart(2,"0");
+ $("cd").textContent=`${p(Math.floor(s/3600))}:${p(Math.floor(s%3600/60))}:${p(s%60)}`;
+ try{$("hijri").textContent=new Intl.DateTimeFormat(loc(1),{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:place.tz}).format(now)}catch(e){$("hijri").textContent=""}
+ $("greg").textContent=new Intl.DateTimeFormat(loc(),{day:"numeric",month:"long",year:"numeric",timeZone:place.tz}).format(now)}
+
+function save(){store.set("w_place",JSON.stringify(place));store.set("w_method",method);store.set("w_asr",String(asrF))}
+function locate(silent){
+ if(!navigator.geolocation){if(!silent){status=u("denied");renderPlace()}return}
+ if(!silent){status=u("locating");renderPlace()}
+ navigator.geolocation.getCurrentPosition(p=>{status="";place={lat:p.coords.latitude,lng:p.coords.longitude,tz:devTZ,city:null};if(!store.get("w_method"))method=tzMethod(devTZ);save();renderStatic()},()=>{if(!silent){status=u("denied");renderPlace();setTimeout(()=>{status="";renderPlace()},6000)}},{enableHighAccuracy:false,timeout:12000,maximumAge:6e5})}
+
+$("langs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;lang=b.dataset.l;store.set("w_lang",lang);renderStatic()});
+$("gps").addEventListener("click",()=>locate(false));
+$("city").addEventListener("change",e=>{if(e.target.value==="gps")return;const c=CITIES[+e.target.value];place={lat:c[2],lng:c[3],tz:c[4],city:+e.target.value};method=tzMethod(c[4]);asrF=tzAsr(c[4]);status="";save();renderStatic()});
+$("method").addEventListener("change",e=>{method=e.target.value;save();tick()});
+$("asr").addEventListener("change",e=>{asrF=+e.target.value;save();tick()});
+
+// compass ticks
+$("ticks").innerHTML=Array.from({length:72},(_,i)=>{const a=i*5,l=i%6===0?12:6;return`<line x1="150" y1="${18}" x2="150" y2="${18+l}" stroke="var(--mute)" stroke-width="${i%6===0?2:1}" transform="rotate(${a} 150 150)"/>`}).join("");
+let live=false;
+function onOri(e){let h=e.webkitCompassHeading!=null?e.webkitCompassHeading:(e.absolute&&e.alpha!=null?360-e.alpha:null);if(h==null)return;live=true;$("rose").style.transform=`rotate(${-h}deg)`;$("cmsg").textContent=""}
+$("compass").addEventListener("click",async()=>{
+ try{if(typeof DeviceOrientationEvent!=="undefined"&&DeviceOrientationEvent.requestPermission){const r=await DeviceOrientationEvent.requestPermission();if(r!=="granted")throw 0}
+ if(typeof DeviceOrientationEvent==="undefined")throw 0;
+ window.addEventListener("deviceorientationabsolute",onOri,true);window.addEventListener("deviceorientation",onOri,true);
+ setTimeout(()=>{if(!live)$("cmsg").textContent=u("nocompass")},2500)}catch(e){$("cmsg").textContent=u("nocompass")}});
+
+let dp=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;$("instBtn").style.display="inline-flex"});
+$("instBtn").addEventListener("click",async()=>{if(!dp)return;dp.prompt();const r=await dp.userChoice;dp=null;$("instBtn").style.display="none";if(r.outcome==="accepted")$("insS").textContent=INS[lang].ok});
+if("serviceWorker" in navigator&&location.protocol==="https:"){try{navigator.serviceWorker.register("sw.js").catch(()=>{})}catch(e){}}
+renderStatic();
+setInterval(tick,1000);
+if(!store.get("w_place"))locate(true);
+}
+</script>
+</body>
+</html>
